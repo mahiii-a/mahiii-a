@@ -22,10 +22,10 @@ I'm a student at IGDTUW in Delhi. I build web apps, and I've done ML research an
 
 | Project | What it is | Built with |
 |---|---|---|
-| [**ctrl + c**](https://github.com/mahiii-a/ctrl-c) · [live](https://ctrl-c-ode.vercel.app/) | Shared daily DSA streak for friend groups. If one person misses, it resets for everyone. | React, Node, Postgres |
+| [**ctrl + c**](https://github.com/mahiii-a/ctrl-c-ode) · [live](https://ctrl-c-ode.vercel.app/) | Shared daily DSA streak for friend groups. If one person misses, it resets for everyone. | React, Node, Postgres |
 | [**Soroban+**](https://github.com/mahiii-a/soroban) · [live](https://soroban-beta.vercel.app) | Gamified trainer for the Japanese abacus, with timed challenges and saved progress. | React, Supabase |
-| [**drdo**](https://github.com/mahiii-a/drdo) | Backend for a RAG chatbot, built during my DRDO internship. | 
-| [**mental_health_research**](https://github.com/mahiii-a/mental_health_research) | Compared 10 ML models for predicting student depression risk. Co-authored paper. | Python, scikit-learn |
+| [**DRDO Internship (brief code due to security restrictions)**](https://github.com/mahiii-a/drdo-assistant-main) | Backend for a RAG chatbot, built during my DRDO internship. | 
+| [**Mental Health Research**](https://github.com/mahiii-a/mental_health_research) | Compared 10 ML models for predicting student depression risk. Co-authored paper. | Python, scikit-learn |
 | [**Finivesta**](https://github.com/mahiii-a/official-fini) | Technical head. Maintained the site, built new pages, shipped daily updates. |
 
 ## Currently
