@@ -1,7 +1,7 @@
 <img src="./banner.svg" width="100%" alt="Mahi Arora banner" />
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&duration=3000&pause=1000&color=7AA2F7&center=true&vCenter=true&width=520&lines=Building+web+apps+and+ML+projects;Shared+streaks%2C+abacus+trainers%2C+RAG+backends;TODO%3A+one+line+about+what+you're+learning" alt="Typing tagline" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&duration=3000&pause=1000&color=7AA2F7&center=true&vCenter=true&width=520&lines=Building+web+apps+and+ML+projects;Shared+streaks%2C+abacus+trainers%2C+RAG+backends;" alt="Typing tagline" />
 </p>
 
 <p align="center">
