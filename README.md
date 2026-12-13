@@ -1,12 +1,12 @@
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1a1b27,100:7aa2f7&height=180&section=header&text=Mahi%20Arora&fontColor=ffffff&fontSize=50&fontAlignY=38&desc=IGDTUW%20%C2%B7%20web%20%26%20ML&descAlignY=60&descSize=18" width="100%" alt="Mahi Arora banner" />
+<img src="./banner.svg" width="100%" alt="Mahi Arora banner" />
 
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&duration=3000&pause=1000&color=7AA2F7&center=true&vCenter=true&width=520&lines=Building+web+apps+and+ML+projects;Shared+streaks%2C+abacus+trainers%2C+RAG+backends;TODO%3A+one+line+about+what+you're+learning" alt="Typing tagline" />
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/TODO"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="mailto:TODO@email.com"><img src="https://img.shields.io/badge/Email-1a1b27?style=for-the-badge&logo=gmail&logoColor=7aa2f7" alt="Email" /></a>
+  <a href="https://www.linkedin.com/in/mahi-arora-b0a92a322/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="mailto:aroramahi5432@gmail.com"><img src="https://img.shields.io/badge/Email-1a1b27?style=for-the-badge&logo=gmail&logoColor=7aa2f7" alt="Email" /></a>
 </p>
 
 ## About
